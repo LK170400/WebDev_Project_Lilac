@@ -91,13 +91,6 @@ messageField.addEventListener("input", function() {
   charCount.textContent = messageField.value.length + " / 500";
 });
 
-// Run validation as soon as the user leaves a field (blur event)
-firstName.addEventListener("blur", () => validateName(firstName, "First name"));
-lastName.addEventListener("blur", () => validateName(lastName, "Last name"));
-email.addEventListener("blur", () => validateEmail(email));
-reason.addEventListener("change", () => validateReason(reason));
-messageField.addEventListener("blur", () => validateMessage(messageField));
-
 // Handle form submission
 form.addEventListener("submit", function(event) {
   event.preventDefault(); // Stop the page from reloading
