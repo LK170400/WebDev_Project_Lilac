@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact - Wheels On Fire</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="main-header">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="header-content">
+      <h1 class="header-title">
+        <a
+          href="index.html"
+          class="header-link"
+          aria-label="Wheels On Fire, home page"
+          >Wheels On Fire</a
+        >
+      </h1>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="story.html">Story</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <div class="contact-header">
+        <h2>Contact Us</h2>
+        <p>
+          Got a question, some feedback or a technical issue? Fill in the form
+          below and we’ll get back to you. Fields marked <strong>*</strong> are
+          required.
+        </p>
+      </div>
+
+      <div class="contact-box">
+        <!-- novalidate: HTML rules still apply, but JavaScript shows our own clear error messages -->
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="first-name">First Name *</label>
+            <input
+              type="text"
+              id="first-name"
+              name="first-name"
+              required
+              minlength="2"
+              maxlength="40"
+              autocomplete="given-name"
+              aria-describedby="first-name-error"
+            />
+            <span
+              class="error-message"
+              id="first-name-error"
+              role="alert"
+            ></span>
+          </div>
+
+          <div class="form-group">
+            <label for="last-name">Last Name *</label>
+            <input
+              type="text"
+              id="last-name"
+              name="last-name"
+              required
+              minlength="2"
+              maxlength="40"
+              autocomplete="family-name"
+              aria-describedby="last-name-error"
+            />
+            <span
+              class="error-message"
+              id="last-name-error"
+              role="alert"
+            ></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              maxlength="100"
+              autocomplete="email"
+              aria-describedby="email-error"
+            />
+            <span class="error-message" id="email-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="reason">Reason for Inquiry *</label>
+            <select
+              id="reason"
+              name="reason"
+              required
+              aria-describedby="reason-error"
+            >
+              <option value="">-- Please choose a reason --</option>
+              <option value="general">General</option>
+              <option value="feedback">Feedback</option>
+              <option value="technical-support">Technical support</option>
+            </select>
+            <span class="error-message" id="reason-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              required
+              minlength="10"
+              maxlength="500"
+              aria-describedby="message-help message-error"
+            ></textarea>
+            <span class="help-text" id="message-help"
+              >Between 10 and 500 characters.
+              <span id="char-count">0 / 500</span></span
+            >
+            <span class="error-message" id="message-error" role="alert"></span>
+          </div>
+
+          <button type="submit" class="submit-button">Send Message</button>
+
+          <p
+            id="form-success"
+            class="success-message"
+            role="status"
+            tabindex="-1"
+            hidden
+          ></p>
+        </form>
+      </div>
+    </main>
+
+    <footer class="main-footer">
+      <div class="container">
+        <p>&copy; WheelsOnFire.com All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="contact.js"></script>
+  </body>
+</html>

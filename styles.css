@@ -265,3 +265,123 @@ body {
     }
 }
 
+/* ==========================================================
+Contact Page (form)
+   ========================================================== */
+.contact-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-box {
+    background-color: rgb(0, 0, 0);
+    border: 2px solid #fefcfc;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+/* Flexbox: stack the form fields */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 1rem;
+    padding: 10px;
+    color: #000000;
+    background-color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 6px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 3px solid #ffd54f;
+    outline-offset: 2px;
+}
+
+.contact-form input:hover,
+.contact-form select:hover,
+.contact-form textarea:hover {
+    border-color: #ffd54f;
+}
+
+/* Errors: red border AND a text message with an icon (not colour alone) */
+.contact-form .invalid {
+    border: 3px solid #ff6b6b;
+}
+
+.error-message {
+    color: #ff9e9e;
+    font-weight: bold;
+    min-height: 1.2em;
+}
+
+.help-text {
+    font-size: 0.9rem;
+    color: #dddddd;
+}
+
+.submit-button {
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 12px 20px;
+    color: #000000;
+    background-color: #ffd54f;
+    border: 2px solid #ffd54f;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #000000;
+    color: #ffd54f;
+}
+
+.submit-button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+.success-message {
+    color: #9dffb0;
+    font-weight: bold;
+    border: 2px solid #9dffb0;
+    border-radius: 8px;
+    padding: 12px;
+    max-width: none;
+    margin: 0;
+}
+
+@media (max-width: 599px) {
+    .contact-box {
+        margin: 10px;
+        padding: 14px;
+    }
+}
